@@ -779,6 +779,22 @@ footer span,footer a {
   color:var(--dim);
   font-size:9px
 }
+.swiftfuel-shots {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:flex-start;
+  justify-content:center;
+  gap:12px
+}
+.swiftfuel-shots .featured-shot {
+  flex:1 1 155px;
+  max-width:225px;
+  min-width:0
+}
+.swiftfuel-shots .featured-shot img {
+  aspect-ratio:auto;
+  object-fit:contain
+}
 .project-gallery {
   display:grid;
   grid-template-columns:repeat(3,1fr);

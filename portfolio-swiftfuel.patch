@@ -1,0 +1,84 @@
+--- /tmp/portfolio-index-original.html	2026-12-17 09:28:07.846179119 +0100
++++ /home/hatch/workspace/code/Portfolio/index.html	2026-12-17 09:31:06.749128397 +0100
+@@ -49,7 +49,7 @@
+         <div class="profile-code" aria-label="Informations principales">
+           <span class="line-number">01</span><span class="brace">{</span>
+           <span class="line-number">02</span><p><b>"formation"</b>: <em>"Bachelor · CESI"</em>,</p>
+-          <span class="line-number">03</span><p><b>"disponible"</b>: <em>"mai 2027"</em>,</p>
++          <span class="line-number">03</span><p><b>"disponible"</b>: <em>"22 mars 2027"</em>,</p>
+           <span class="line-number">04</span><p><b>"durée"</b>: <em>"4 mois"</em>,</p>
+           <span class="line-number">05</span><p><b>"recherche"</b>: <em>"stage · secteur privé"</em>,</p>
+           <span class="line-number">06</span><p><b>"intérêts"</b>: [</p>
+@@ -76,9 +76,9 @@
+       <div class="section-marker" aria-hidden="true"><span>03</span><i></i></div>
+       <div class="section-heading"><p class="kicker">02. Compétences</p><h2>Une base solide,<br><span>toujours en évolution.</span></h2></div>
+       <div class="skills-grid skills-enhanced">
+-        <article class="skill-card front-skill"><span class="skill-index">01</span><div class="skill-icon" aria-hidden="true">&lt;/&gt;</div><h3>Front-end</h3><div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
++        <article class="skill-card front-skill"><span class="skill-index">01</span><div class="skill-icon" aria-hidden="true">&lt;/&gt;</div><h3>Front-end</h3><div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>TypeScript</span></div></article>
+         <article class="skill-card back-skill"><span class="skill-index">02</span><div class="skill-icon" aria-hidden="true">{ }</div><h3>Back-end</h3><div class="tech-list"><span>PHP</span><span>Python</span><span>C#</span></div></article>
+-        <article class="skill-card app-skill"><span class="skill-index">03</span><div class="skill-icon" aria-hidden="true">APP</div><h3>Applications</h3><div class="tech-list"><span>.NET MAUI</span><span>XAML</span></div></article>
++        <article class="skill-card app-skill"><span class="skill-index">03</span><div class="skill-icon" aria-hidden="true">APP</div><h3>Applications</h3><div class="tech-list"><span>React Native</span><span>Expo</span><span>.NET MAUI</span><span>XAML</span><span>ML Kit</span></div></article>
+         <article class="skill-card data-skill"><span class="skill-index">04</span><div class="skill-icon" aria-hidden="true">DB</div><h3>Données</h3><div class="tech-list"><span>SQL</span><span>PDO</span></div></article>
+         <article class="skill-card version-skill"><span class="skill-index">05</span><div class="skill-icon" aria-hidden="true">git</div><h3>Versioning</h3><div class="tech-list"><span>Git</span><span>GitHub</span></div></article>
+         <article class="skill-card environment-skill"><span class="skill-index">06</span><div class="skill-icon" aria-hidden="true">□</div><h3>Environnement</h3><div class="tech-list"><span>Docker</span><span>Docker Compose</span></div></article>
+@@ -93,7 +93,7 @@
+     <!-- Études de cas : chaque projet présente son contexte, sa stack et ses visuels. -->
+     <section id="projets" class="page-section content-section">
+       <div class="section-marker" aria-hidden="true"><span>04</span><i></i></div>
+-      <div class="section-heading projects-heading"><div><p class="kicker">03. Projets sélectionnés</p><h2>Des idées<br><span>mises en pratique.</span></h2></div><p>Deux projets qui montrent ma manière d'apprendre, de structurer une solution et de résoudre un problème.</p></div>
++      <div class="section-heading projects-heading"><div><p class="kicker">03. Projets sélectionnés</p><h2>Des idées<br><span>mises en pratique.</span></h2></div><p>Trois projets qui montrent ma manière d'apprendre, de structurer une solution et de résoudre un problème.</p></div>
+       <div class="project-showcase">
+         <article class="case-study case-study-stt">
+           <div class="case-topline"><span>01</span><span>Stage · DISP Strasbourg</span><span>Projet principal</span></div>
+@@ -127,9 +127,9 @@
+               <p class="case-lead">Une application de gestion sportive développée en équipe dans le cadre d'un projet de cours.</p>
+               <div class="case-facts">
+                 <div><span>Ma contribution</span><p>Gestion des équipes : recrutement, modification et suppression des joueurs.</p></div>
+-                <div><span>Logique métier</span><p>Conception du calcul de puissance d'une équipe à partir des aptitudes de chaque joueur et de son poste.</p></div>
++                <div><span>Logique métier</span><p>Conception du calcul de puissance d'une équipe à partir des aptitudes de chaque joueur et de son poste. Une évolution multiplateforme du projet est en cours en groupe.</p></div>
+               </div>
+-              <div class="case-actions"><a class="project-link" href="https://github.com/marc19555/SportManagerOO" target="_blank" rel="noreferrer">Voir le dépôt GitHub <span>↗</span></a></div>
++              <div class="case-actions"><a class="project-link" href="https://github.com/alvyncode/SportManagerOO" target="_blank" rel="noreferrer">Voir le dépôt GitHub <span>↗</span></a></div>
+             </div>
+             <figure class="featured-shot"><img src="assets/projects/sportmanager-team.png" alt="Écran de gestion des joueurs et du score d'une équipe dans SportManager"><figcaption>Gestion des joueurs et calcul du score d'équipe</figcaption></figure>
+           </div>
+@@ -141,8 +141,29 @@
+           <div class="tags case-tags"><span class="tag-back">C#</span><span class="tag-app">.NET MAUI</span><span class="tag-method">MVVM</span><span class="tag-method">POO</span><span class="tag-method">Travail en équipe</span></div>
+         </article>
+ 
++        <article class="case-study case-study-swiftfuel">
++          <div class="case-topline"><span>03</span><span>Projet personnel · Mobile</span><span>En développement actif</span></div>
++          <div class="case-layout">
++            <div class="case-copy">
++              <p class="project-type">React Native · Expo · TypeScript · ML Kit</p>
++              <h3>SwiftFuel</h3>
++              <p class="case-lead">Une application mobile de suivi de consommation E85 : enregistrement des pleins, calcul de la consommation et du coût aux 100 km, graphiques d'évolution et comparaison des prix des stations.</p>
++              <div class="case-facts">
++                <div><span>OCR sur l'appareil</span><p>Photographie de la pompe, du ticket ou du compteur, puis préremplissage des champs grâce à Google ML Kit, sans clé API. La fiabilisation de la lecture reste un chantier en cours.</p></div>
++                <div><span>Données stations</span><p>Prix publics du ministère de l'Économie et enseignes OpenStreetMap, filtrage par carburant et par département, puis ouverture de l'itinéraire dans l'application de cartes.</p></div>
++              </div>
++              <div class="case-actions"><a class="project-link" href="https://github.com/marc19555/swiftfuel" target="_blank" rel="noreferrer">Voir le dépôt GitHub <span>↗</span></a></div>
++            </div>
++            <div class="pipeline" aria-label="Fonctionnement de SwiftFuel">
++              <div><span>01</span><strong>Photo</strong><small>Pompe, ticket ou compteur</small></div><i>→</i>
++              <div><span>02</span><strong>OCR ML Kit</strong><small>Lecture sur l'appareil</small></div><i>→</i>
++              <div><span>03</span><strong>Plein enregistré</strong><small>Stockage local</small></div><i>→</i>
++              <div><span>04</span><strong>Statistiques</strong><small>Conso et coût aux 100 km</small></div>
++            </div>
++          </div>
++          <div class="tags case-tags"><span class="tag-app">React Native</span><span class="tag-app">Expo</span><span class="tag-method">TypeScript</span><span class="tag-data">ML Kit OCR</span><span class="tag-method">Données ouvertes</span></div>
++        </article>
+       </div>
+-      <p class="repository-note">Note : <strong>openhuman</strong> est un fork et n'est pas présenté comme un projet personnel.</p>
+     </section>
+ 
+     <!-- Chronologie des expériences et prochaine étape recherchée. -->
+@@ -152,7 +173,7 @@
+       <div class="timeline">
+         <article><time>2024 — aujourd'hui</time><div><h3>Bachelor Développeur informatique</h3><p>CESI · Lingolsheim</p></div></article>
+         <article><time>2026</time><div><h3>Stage de 2 mois</h3><p>DISP Strasbourg · projet de transcription IA locale</p></div></article>
+-        <article class="next"><time>Mai 2027</time><div><h3>Stage recherché · 4 mois</h3><p>Développement informatique · secteur privé de préférence</p></div></article>
++        <article class="next"><time>22 mars 2027</time><div><h3>Stage recherché · 4 mois</h3><p>Développement informatique · secteur privé de préférence</p></div></article>
+       </div>
+     </section>
+ 
